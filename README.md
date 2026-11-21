@@ -1,4 +1,14 @@
+![UOR JCS NFC: provisional UOR Foundation illustration, not approved branding](assets/readme-banner-PLACEHOLDER.png)
+
+*Illustrative Foundation PNG placeholder, pending brand review.*
+
 # uor-jcs-nfc
+
+**A strict JSON canonicalization and SHA-256 digest profile, currently an unpublished RC5 draft.** Its reference implementation and conformance materials are included for inspection, not evidence of a finalized registry entry.
+
+[Specification](SPEC.md) · [Reference implementation](uor_jcs_nfc_ref.py) · [Conformance](#conformance) · [Regenerate vectors](#regenerating-the-corpus) · [Identity boundaries](#jcs1-is-a-different-context) · [License](#license)
+
+[![Publication status: provisional RC5](https://img.shields.io/badge/publication-provisional%20RC5-718096)](#conformance) [![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-718096)](LICENSE)
 
 > **Publication status — provisional RC5 draft.** `SPEC.md` version 1.1 and
 > `uor_jcs_nfc_ref.py` are the stable publication targets in this commit. The
